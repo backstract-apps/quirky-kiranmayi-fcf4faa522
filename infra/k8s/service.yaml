@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: quirky-kiranmayi-fcf4faa522-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: quirky-kiranmayi-fcf4faa522
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
